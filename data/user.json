@@ -1,0 +1,56 @@
+[
+    {
+        "text":"apprendre",
+        "mot de passe": "1245nb",
+        "index": 2,
+        "ville":"New York",
+        "Checked checkbox": true,
+        "Default checkbox": false,
+        "Checked radio": false,
+        "Default radio": false
+        
+
+    },
+
+    {
+        "text":"jouer",
+        "mot de passe":"kjipq@",
+        "index":3,
+        "ville":"Seattle",
+        "Checked checkbox": false,
+        "Default checkbox": true,
+        "Checked radio": false,
+        "Default radio": false
+    
+    },
+
+
+    {
+        "text":"alex",
+        "mot de passe":"1245ù@",
+        "index":1,
+        "ville": "San Francisco",
+        "Checked checkbox": false,
+        "Default checkbox": false,
+        "Checked radio": true,
+        "Default radio": false
+    },
+
+        
+    {
+        "text":"kiolm",
+        "mot de passe":"896547op",
+        "index":2,
+        "ville":"Chicago",
+        "Checked checkbox": false,
+        "Default checkbox": false,
+        "Checked radio": false,
+        "Default radio": true
+    }
+    
+    
+   
+
+
+
+]
